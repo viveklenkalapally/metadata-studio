@@ -39,3 +39,14 @@ $('drop').onclick=()=>$('files').click();$('drop').onkeydown=e=>{if(e.key==='Ent
 $('drop').ondragover=e=>{e.preventDefault();$('drop').classList.add('drag');};$('drop').ondragleave=()=> $('drop').classList.remove('drag');$('drop').ondrop=e=>{e.preventDefault();$('drop').classList.remove('drag');add(e.dataTransfer.files);};
 $('clear').onclick=()=>{if(items.some(i=>i.running))return;items.splice(0);$('list').replaceChildren();update();};
 fetch('/health').then(r=>r.json()).then(j=>{$('video-status').textContent=j.video?'MP4 & MOV available':'MP4 & MOV require FFmpeg';}).catch(()=>{$('video-status').textContent='Local server unavailable';});
+
+// Local interface preference only; never store or transmit media.
+(function setupTheme(){
+ const root=document.documentElement, button=document.getElementById('theme-toggle'), label=document.getElementById('theme-text');
+ if(!button||!label)return;
+ const glyph=button.querySelector('.theme-symbol');
+ function apply(mode){root.dataset.theme=mode;const next=mode==='dark'?'light':'dark';label.textContent=next==='light'?'Light mode':'Dark mode';glyph.textContent=next==='light'?'☀':'☾';button.setAttribute('aria-label','Switch to '+next+' mode');}
+ let saved='dark';try{const v=localStorage.getItem('metadata-studio-theme');if(v==='dark'||v==='light')saved=v;}catch(_){}
+ apply(saved);
+ button.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';apply(next);try{localStorage.setItem('metadata-studio-theme',next);}catch(_){}});
+})();
