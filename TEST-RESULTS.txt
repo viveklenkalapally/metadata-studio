@@ -1,0 +1,23 @@
+test_invalid_jpeg (test_cleaner.ImageTests.test_invalid_jpeg) ... ok
+test_jpeg_orientation (test_cleaner.ImageTests.test_jpeg_orientation) ... ok
+test_jpeg_provenance (test_cleaner.ImageTests.test_jpeg_provenance) ... ok
+test_jpeg_xmp_and_comment (test_cleaner.ImageTests.test_jpeg_xmp_and_comment) ... ok
+test_png (test_cleaner.ImageTests.test_png) ... ok
+test_png_provenance (test_cleaner.ImageTests.test_png_provenance) ... ok
+test_progressive_jpeg (test_cleaner.ImageTests.test_progressive_jpeg) ... ok
+test_truncated (test_cleaner.ImageTests.test_truncated) ... ok
+test_webp (test_cleaner.ImageTests.test_webp) ... ok
+test_invalid (test_cleaner.OtherTests.test_invalid) ... ok
+test_local_http (test_cleaner.OtherTests.test_local_http) ... ok
+test_video (test_cleaner.OtherTests.test_video) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.121s
+
+OK
+
+Syntax: app.py, cleaner.py, app.js checked.
+Local HTTP integration: /, /inspect, /clean, authorization failure verified.
+Headless Chromium was unavailable in the test environment; real browser UI and Windows launch have not been verified.
+
+2026-12-24 v1.1 Windows validation: installed FFmpeg 9.1, direct executable discovery, actual HTTP health MP4/MOV enabled, synthetic MP4 inspect/clean/reinspect successful, decoded video hash identical, JavaScript syntax passed. User screenshot confirms MP4 metadata inspection available. Signed provenance guard retained.

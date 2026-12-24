@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.clean.*
+*_clean.*
+.DS_Store
+
+# Local backups and media are never committed
+*.bak
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.mov
+.env
