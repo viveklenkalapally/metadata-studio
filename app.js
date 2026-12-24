@@ -1,3 +1,9 @@
+const faviconSvg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#161718"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 43V21l10 13 10-13v22"/><path d="M54 23c-3-3-14-6-17 1-3 6 4 8 9 10 7 3 11 11 0 12-5 1-8-1-11-4"/></g></svg>';
+const favicon = document.createElement('link');
+favicon.rel='icon'; favicon.type='image/svg+xml';
+favicon.href=URL.createObjectURL(new Blob([faviconSvg],{type:'image/svg+xml'}));
+document.head.appendChild(favicon);
+
 const $=id=>document.getElementById(id);
 const token=document.querySelector('meta[name=local-token]').content;
 const max=256*1024*1024, items=[];
