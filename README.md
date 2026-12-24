@@ -25,4 +25,4 @@ Supported JPEG EXIF, XMP, APP metadata and comments; PNG text (including common 
 - Tests: `python -m unittest discover -s tests -v`. Test suite uses synthetic fixtures; optional FFmpeg/Pillow checks are skipped if not installed.
 
 ## License
-Personal project. No affiliation with any social-media service.
+Copyright © 2026 RitualWorks. All rights reserved. No affiliation with any social-media service.

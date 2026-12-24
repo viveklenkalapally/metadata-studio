@@ -3,50 +3,28 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="local-token" content="__TOKEN__">
-<title>Metadata Studio | Local Media Privacy</title>
+<title>Metadata Studio | RitualWorks</title>
 <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
 </head>
 <body>
-<div class="ambient" aria-hidden="true"></div>
 <main>
 <header class="topbar">
-  <a class="brand" href="/" aria-label="Metadata Studio home"><span class="logo">MS</span><span class="wordmark">Metadata<span>Studio</span></span></a>
-  <div class="top-controls"><span class="pill"><i></i> OFFLINE / LOCAL</span><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-symbol" aria-hidden="true">☀</span><span id="theme-text">Light mode</span></button></div>
+ <a class="brand" href="/" aria-label="Metadata Studio home"><span class="logo">MS</span><span class="wordmark">Metadata<span> Studio</span><small>by RitualWorks</small></span></a>
+ <div class="top-controls"><span class="local"><i></i> Local only</span><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode"><span class="theme-symbol" aria-hidden="true">☀</span><span id="theme-text">Light mode</span></button></div>
 </header>
-<section class="hero">
- <div class="hero-copy">
-   <p class="eyebrow"><span class="indicator"></span> PRIVATE MEDIA WORKSPACE <span>/ V1.1</span></p>
-   <h1>Keep the media.<br><em>Leave less behind.</em></h1>
-   <p class="intro">Reveal hidden metadata, clean supported fields, and verify the result. All on your device.</p>
-   <a class="hero-cta" href="#workspace">Start cleaning <span aria-hidden="true">↘</span></a>
-   <div class="features"><span>✓ No accounts</span><span>✓ Original untouched</span><span>✓ No media re-encoding</span></div>
- </div>
- <div class="hero-visual" aria-hidden="true">
-   <div class="visual-grid"></div><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit orbit-3"></div>
-   <div class="orb"><div class="orb-core"><span>MS</span><small>LOCAL ENGINE</small></div></div>
-   <div class="orbit-particle particle-1"></div><div class="orbit-particle particle-2"></div>
-   <div class="float-tag tag-one"><b>01</b><span>INSPECT</span><i></i></div>
-   <div class="float-tag tag-two"><b>02</b><span>CLEAN</span><i></i></div>
-   <div class="float-tag tag-three"><b>03</b><span>VERIFY</span><i></i></div>
-   <div class="visual-caption"><span>SAFE COPY</span><span> / </span><span>NO CLOUD</span></div>
- </div>
-</section>
-<section class="metrics" aria-label="Workspace features">
- <div><span class="metric-number">05</span><span><b>Media formats</b><small>JPEG / PNG / WebP / MP4 / MOV</small></span></div>
- <div><span class="metric-number">30</span><span><b>Files per queue</b><small>256 MiB per file</small></span></div>
- <div><span class="metric-number">00</span><span><b>External uploads</b><small>Local-only processing</small></span></div>
-</section>
 <section class="workspace" id="workspace">
- <div class="row"><div><p class="section-label">01 / MEDIA WORKSPACE</p><h2>Drop. Inspect. Refine.</h2><p class="format-line">JPEG, PNG, WebP <span class="dot-separator">•</span> <span id="video-status">Checking video support…</span></p></div><button id="clear" class="secondary" disabled>Clear list</button></div>
+ <div class="row"><div><h1>Clean metadata<span class="title-dot">.</span></h1><p class="intro">Inspect, clean and verify your photos and videos on your device.</p></div><button id="clear" class="secondary" disabled>Clear list</button></div>
  <div id="drop" class="drop" tabindex="0" role="button" aria-label="Choose media files">
-   <div class="scan-frame" aria-hidden="true"><span></span><span></span><span></span><span></span><div class="scanbeam"></div></div>
-   <div class="upload-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 24V7m-7 7 7-7 7 7M5 23v4h22v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-   <strong>Drop files here</strong><span>or click to browse · up to 30 files, 256 MiB each</span>
-   <input id="files" type="file" accept=".jpg,.jpeg,.png,.webp,.mp4,.mov" multiple hidden>
+  <div class="scan-frame" aria-hidden="true"><span></span><span></span><span></span><span></span><div class="scanbeam"></div></div>
+  <div class="upload-orb" aria-hidden="true"><div class="upload-icon"><svg viewBox="0 0 32 32" fill="none"><path d="M16 24V7m-7 7 7-7 7 7M5 23v4h22v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <strong>Drop files here</strong><span>or click to browse</span><small>JPEG · PNG · WebP · MP4 · MOV</small>
+  <input id="files" type="file" accept=".jpg,.jpeg,.png,.webp,.mp4,.mov" multiple hidden>
  </div>
- <div class="status-bar"><span class="status-light"></span><div id="summary" role="status" aria-live="polite">Select media to inspect.</div><span class="local-label">127.0.0.1 · LOCAL</span></div><div id="list"></div>
+ <div class="status-bar"><span class="status-light"></span><div id="summary" role="status" aria-live="polite">Select media to inspect.</div><span id="video-status">Checking video support…</span></div>
+ <div id="list"></div>
+ <p class="workspace-hint">Up to 30 files · 256 MiB each · Originals stay untouched.</p>
 </section>
-<section class="note"><div class="note-icon" aria-hidden="true">i</div><div><h3>Transparency by design</h3><p>Removes supported descriptive metadata such as EXIF, XMP, comments, PNG prompt/workflow text and video container tags. Recognized signed-provenance or special media is flagged and left unchanged. Color profile and orientation are preserved where supported. Metadata hints are not proof of AI origin. Platforms may classify media independently; this tool neither changes existing posts nor removes invisible watermarks. Disclose AI-generated content where required.</p></div></section>
-<footer><span>MS / METADATA STUDIO</span><span>PRIVATE BY DEFAULT · LOCALHOST</span><span>V1.1</span></footer>
+<details class="note"><summary>About metadata cleanup</summary><p>Removes supported descriptive metadata such as EXIF, XMP, comments, PNG prompt/workflow text and video container tags. Recognized signed-provenance or special media is flagged and left unchanged. Color profile and orientation are preserved where supported. Metadata hints are not proof of AI origin. Platforms may classify media independently; this tool neither changes existing posts nor removes invisible watermarks. Disclose AI-generated content where required.</p></details>
+<footer>© 2026 RitualWorks. All rights reserved.</footer>
 </main>
 </body></html>
